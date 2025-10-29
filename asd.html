@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+    <style>
+        table {
+            border-collapse: collapse;
+        }
+
+        td,
+        th {
+            border: solid 3px black;
+        }
+    </style>
+</head>
+
+<body>
+    <i>Qiya matn</i>
+    <b>Qalin shrift</b>
+    <strong>Qalin shrift</strong>
+    <!-- ol - bu tartiblangan ro'yhat -->
+    <ol>
+        <li>element1</li>
+        <li>element2</li>
+    </ol>
+    <!-- ul - bu tartiblanmagan ro'yhat -->
+    <ul>
+        <li>element1</li>
+        <li>element2</li>
+    </ul>
+    <h1>katta sarlavha</h1>
+    <h6>kichik sarlavha</h6>
+    <p>Paragraf</p>
+    <a href="https:/kun.uz">Kunuz sayti</a><br>
+    <!-- img ning alt attributi - rasm yuklanmay qolganda, rasm o'rniga chiqadigan yozuv -->
+    <img src="Computer-Types-1024x1024.png" width="300px" alt="Kompyuter rasmi">
+    <!-- controls - bu video yoki audioni boshqarish imkonini beruvchi attribut -->
+    <video src="videofayl.mp4" controls></video> <br>
+    <audio src="qushiq 1.mp3" controls></audio>
+    <span>Oddiy matn</span>
+    <div></div>
+
+    <table>
+        <thead>
+            <!-- colspan - bu gorizontal yo'nalishda nechda bo'lakni birlashtirish kerakligi -->
+            <th colspan="2">F.I.O</th>
+            <th>Tel</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Diyorbek</td>
+                <td>Komilov</td>
+                <!-- rowspan - bu vertikal ustunlarni birlashtirish -->
+                <td rowspan="2">123456789</td>
+            </tr>
+            <tr>
+                <td>Alibek</td>
+                <td>Ro'zimboyev</td>
+            </tr>
+        </tbody>
+    </table>
+    <hr>
+
+    <form action="test.html" method="get">
+        <input name="ism" type="text">
+        <input name="tel" type="number"><br>
+        kompyuter<input type="radio" name="qurilma">
+        telefon<input type="radio" name="qurilma">
+        <input type="checkbox">
+        <input type="checkbox"><br>
+        <input type="date"><br>
+        <input type="email"><br>
+        <input type="time"><br>
+        <button type="submit">Ok</button><br>
+        <button type="reset">Clear</button>
+    </form>
+    <hr>
+
+    <br>
+    <select name="" id="">
+        <option value="uzbekistan">UZB</option>
+        <option value="russia">RU</option>
+    </select>
+
+    <!-- textarea - bu katta matn yozish uchun kiritish maydoni -->
+    <textarea name="" id=""></textarea>
+    <code>console.log(1)</code>
+
+    <br><br><br><br><br><br><br>
+</body>
+
+</html>
